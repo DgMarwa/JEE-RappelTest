@@ -1,0 +1,8 @@
+ALTER TABLE compte
+ADD COLUMN banque_id INT;
+
+ALTER TABLE compte
+ADD CONSTRAINT fk_banque
+FOREIGN KEY (banque_id)
+REFERENCES banque(id)
+ON DELETE CASCADE;
